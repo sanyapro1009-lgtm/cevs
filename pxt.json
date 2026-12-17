@@ -1,0 +1,10 @@
+{
+    "name": "dual-melody",
+    "version": "0.6.0",
+    "description": "Experimental plucked bass guitar voice for micro:bit V2",
+    "dependencies": {
+        "core": "*"
+    },
+    "files": ["main.ts", "README.md"],
+    "supportedTargets": ["microbit"]
+}
